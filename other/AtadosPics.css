@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+body {
+    background-color: black;
+}
+.gallery {
+    margin-top: 100px; 
+    text-align: center;
+    width: 90%;
+    max-width: 1000px;              /* So pics do not stretch out */
+    margin-left: auto;              /* To make sure pictures are centered */
+    margin-right: auto;  
+}
+
+.main-display {
+    margin-bottom: 30px;            /*Tried to prevent the main picture being right on top of the 3 smaller ones */
+}
+
+.main-display img {                 /* For the main picture */
+    width: 100%;
+    max-width: 700px; 
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.slider-container {
+    overflow: hidden;              /* Wanted to display just 3 pics below the main one */
+    padding: 20px 0;
+}
+
+.slider-wrapper {
+    display: flex;
+    transition: transform 0.5s ease-in-out;              /* Made it look smoother */
+}
+
+.slider-wrapper img {
+    width: 33.33%;                  /* So that just 3 images fit in the slider */
+    padding: 10px;
+    cursor: pointer;
+    transition: opacity 0.3s, transform 0.3s;
+    opacity: 0.4;                  /* To make my images have a faded look*/
+    filter: grayscale(50%); 
+}
+
+/* Highlight the image */
+.slider-wrapper img.active {
+    opacity: 1;
+    filter: grayscale(0%);
+    transform: scale(1.1); 
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+#logo {
+    width:50px;
+
+}
+#footer {
+    color:white;
+    display:flex;
+    gap: 20px;
+}
+
+
+/*start of nav bar, created by Nikos Papadopoulos */
+nav
+{   
+    color:white;
+    z-index: 999999;
+    background-color: rgb(31, 30, 30);
+    position: sticky;
+    top:0px;
+    height:80px;
+    left:0px;
+    right:0px;
+}
+
+nav ul{
+    display: flex; /* changed this */
+   /* overflow: hidden; */
+    margin-top: 0;
+    padding: 0;
+    list-style-type: none;
+    margin-left: 200px;
+    text-decoration: none;
+    justify-content: center; /*I added this */
+    margin: 0;              /*I added this */
+    
+    
+}
+
+nav>ul>li{
+     /* float: left; */
+    text-align: center;
+    margin:0px 0px 0px 0px;
+    font-size: 34px;
+    border:1px solid white;
+    width: 200px;
+    height:62px;
+    line-height:75px;
+    background-color: #333333;
+    padding-bottom: 10px;
+    box-shadow:
+        0 1px 2px #fff,
+        0 -1px 1px #666,
+        inset 0 -1px 1px rgba(0,0,0,0.5),
+        inset 0 1px 1px rgba(255,255,255,0.8);
+    display:block;
+
+
+    position: relative;    /* This is the "Anchor" for the dropdown */
+    /* float: left;        <-- REMOVE THIS */
+}
+
+nav>ul a:hover
+{
+    background-color: #1f2327;
+}
+
+.selected
+{
+ font-weight: bold;
+ color: antiquewhite;
+ text-decoration: none;
+ 
+}
+
+nav>ul>li>a:visited
+{
+    color:inherit;
+    text-decoration:none;
+}
+
+nav>ul>li>a:link
+{
+    color:inherit;
+    text-decoration:none;
+}
+nav a
+{
+    display:block;
+}
+/*end of nav bar*/
+
+
+.seeMore {
+    margin-left: auto; 
+    
+    background-color: black;        /* I wanted to hide the backgrounds mark since I got it from Gemini, it had a gemini mark */
+    color: white;
+    
+    text-decoration: none;
+    padding: 10px 20px;
+    
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    border: 1px solid white;        /* To make it stand out a bit */
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.seeMore:hover {                /* For a nice effect */
+    background-color: white; 
+    color: black;
+}
+
+#frame {
+    width: 90%;
+    max-width: 1400px; 
+    margin: 0 auto;    
+    padding-top: 50px;
+}
+
+.WANG {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    margin-bottom: 80px;            
+    gap: 5%;                        
+}
+
+.WANG img {
+    width: 50%;         
+    height: 450px;      
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5); 
+}
+
+.text-box {
+    width: 45%;        
+}
+
+.text-box p {
+    font-family: 'Permanent Marker', cursive;       /* Added cursive as a backup, just to be sure */
+    color: white;                   
+    text-align: center;             
+    font-size: 28px;                
+    line-height: 1.4;               
+    padding: 50px;                 
+    letter-spacing: 1.5px;              /* Used this to make the text easier to read */
+}
+
+#wang-title{
+    
+    font-family: 'Permanent Marker', cursive;       /* Added cursive as a backup, just to be sure */
+    color: white;                   
+    text-align: center;             
+    font-size: 40px;                
+    line-height: 1.4;               
+    padding: 50px;                 
+    letter-spacing: 1.5px; 
+}
+
+.dropdown-nav {
+    display: none;
+    position: absolute;
+    top: 100%; 
+    left: -1px; 
+    width: 200px; 
+    background-color: #333333;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    z-index: 99999;
+}
+
+.dropdown-nav li {
+    border: 1px solid white;
+    height: 60px;
+    line-height: 60px; 
+    font-size: 24px;   
+}
+
+.dropdown-nav li a{
+    text-decoration: none;
+    color:white;
+}
+
+nav>ul>li:hover .dropdown-nav{
+    display: block;
+}
+
+.linkcolor:link {
+    color:chocolate;
+}
+.linkcolor:visited {
+    color:cornflowerblue;
+}
+.linkcolor:hover {
+    color:bisque;
+}

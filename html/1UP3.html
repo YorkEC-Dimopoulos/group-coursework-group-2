@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="UTF-8">
+        <title>1UP Pictures</title>
+        <link rel="stylesheet" href="../other/1UPphotos.css">
+    </head>
+    <body>
+        
+        <nav>
+            <ul>
+                <li>
+                    <a href="../index.html">Home</a>
+                </li>
+                <li>
+                    <a href="Dictionary.html">Dictionary</a>
+                </li>
+                <li>
+                    <a href="History.html">History</a>
+                </li>
+                <li>
+                    <a href="1UP3.html">Gallery</a>
+                </li>
+                <li style="float:right">
+                    <a href="contact.html">Contact</a>
+                </li>
+                <li> 
+                    <a href="1UP3.html">1UP Pictures</a>
+                    <ul class="dropdown-nav">
+                        <li><a href="1UP2.html">1UP Movie</a></li>
+                        <li><a href="1UP1.html">1UP</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <a href="1UP1.html"><img id="OneUPBack2Main" src="../images/1up-tag.png"></a>
+
+        <div class="slideshow">
+                    <a class="SScontrol" id="previous"><img class="indicator" id="back" src="../images/back.png"></a>
+                    <ul class="SSlist">
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up1.png"> 
+                            </li>
+                            <li class="SSitem">     
+                                <img class="picture" src="../images/1up2.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up3.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up4.png"> 
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up6.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up7.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up9.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up10.png">
+                            </li>
+                            <li class="SSitem">     
+                                <img class="picture" src="../images/1up11.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up12.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up13.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up14.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" src="../images/1up15.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" id="cs2" src="../images/1up16.png">
+                            </li>
+                            <li class="SSitem">
+                                <img class="picture" id="coral"src="../images/1up17.png">
+                            </li>
+                    </ul>
+                    <a class="SScontrol" id="next"> <img class="indicator" id="forward" src="../images/next.png"> </a>
+        </div>        
+
+        <footer>
+            <div id="footer">
+                <p>Page created by <a href="../students/papaioannou.html">Nikolaos Lazaros Papaioannou</a></p>
+                <img src="../images/logo.png" id="logo">
+            </div>
+        </footer>   
+
+
+        <script>
+            
+            const SSitemEls = document.getElementsByClassName("SSitem");
+            let showItem = 0;
+            for(let i = 1; i < SSitemEls.length; i++){
+                SSitemEls[i].style.display="none";
+            }
+            SSitemEls[showItem].style.display="block";
+
+            
+            const nextImage = function(){
+                SSitemEls[showItem].style.display="none";
+                showItem++;
+                if(showItem  >= SSitemEls.length){
+                    showItem = 0;
+                }
+                SSitemEls[showItem].style.display="block";
+            }
+            
+            const nextEl = document.getElementById("next");
+            nextEl.addEventListener("click", nextImage);
+
+            const previousImage = function(){
+                SSitemEls[showItem].style.display="none";
+                showItem--;
+                if(showItem <= -1){
+                    showItem = SSitemEls.length-1;
+                }
+                SSitemEls[showItem].style.display="block";
+            }
+
+            const previousEl = document.getElementById("previous");
+            previousEl.addEventListener("click", previousImage);
+
+        </script>
+    </body>
+
+</html>

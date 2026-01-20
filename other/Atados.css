@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+body {
+    background-image: url("../images/background-16.9-big-hole.png");
+
+    background-size: cover;               
+    background-position: center center;
+    background-attachment:fixed;
+    
+    margin: 0;                 
+    padding: 0;                     /* To make sure there is not ANY white space at the sides and top/bottom side of the page */
+    height: 100vh;
+    overflow: hidden;               /* Removed the scrollbar because it messes up my page structure */
+    display: flex;
+    flex-direction: column;
+
+}
+
+#hole-atados {
+    width: 550px;                  
+    height: 670px;            /* I tried to make sure that the text covers just the black hole in the middle of the background */
+    border-radius: 50%;       /* Made a circle as a textbox */
+    margin: 60px auto; 
+    
+    display: flex;                  
+    align-items: center;           /* Used these to center my text perfectly inside the black hole */
+    justify-content: center;        
+    
+    font-family: 'Permanent Marker', cursive;       /* Added cursive as a backup, just to be sure */
+    color: white;                   
+    text-align: center;             
+    font-size: 18px;                
+    line-height: 1.4;               
+    padding: 50px;                 
+    letter-spacing: 1.5px;              /* Used this to make the text easier to read */
+
+    background-color: transparent;         
+    overflow: hidden;               
+}
+
+#hole-Wang {
+    width: 550px;                  
+    height: 670px;            /* I tried to make sure that the text covers just the black hole in the middle of the background */
+    border-radius: 50%;       /* Made a circle as a textbox */
+    margin: 60px auto; 
+    
+    display: flex;                  
+    align-items: center;           /* Used these to center my text perfectly inside the black hole */
+    justify-content: center;        
+    
+    font-family: 'Permanent Marker', cursive;       /* Added cursive as a backup, just to be sure */
+    color: white;                   
+    text-align: center;             
+    font-size: 17px;                
+    line-height: 1.4;               
+    padding: 50px;                 
+    letter-spacing: 1.5px;              /* Used this to make the text easier to read */
+
+    background-color: transparent;         
+    overflow: hidden;    
+}
+
+#logo {
+    width:50px;
+
+}
+#footer {
+    color:white;
+    display:flex;
+    gap: 20px;
+}
+
+
+/*start of nav bar, created by Nikos Papadopoulos */
+nav
+{   
+    color: white;
+    z-index: 999999;
+    background-color: rgb(31, 30, 30);
+    position: sticky;
+    top:0px;
+    height:80px;
+    left:0px;
+    right:0px;
+}
+
+nav ul{
+    display: block;
+    /* overflow: hidden; */
+    margin-top: 0;
+    padding: 0;
+    list-style-type: none;
+    margin-left: 200px;
+    text-decoration: none;
+    
+}
+
+nav>ul>li{
+    float: left;
+    text-align: center;
+    margin:0px 0px 0px 0px;
+    font-size: 34px;
+    border:1px solid white;
+    width: 200px;
+    height:62px;
+    line-height:75px;
+    background-color: #333333;
+    padding-bottom: 10px;
+    box-shadow:
+        0 1px 2px #fff,
+        0 -1px 1px #666,
+        inset 0 -1px 1px rgba(0,0,0,0.5),
+        inset 0 1px 1px rgba(255,255,255,0.8);
+    display:block;
+
+    position: relative; /* I added this*/
+    float: left;        /* I added this*/
+}
+
+nav>ul a:hover
+{
+    background-color: #1f2327;
+}
+
+.selected
+{
+ font-weight: bold;
+ color: antiquewhite;
+ text-decoration: none;
+ 
+}
+
+nav>ul>li>a:visited
+{
+    color:inherit;
+    text-decoration:none;
+}
+
+nav>ul>li>a:link
+{
+    color:inherit;
+    text-decoration:none;
+}
+nav a
+{
+    display:block;
+}
+/*end of nav bar*/
+
+.seeMore {
+    margin-left: auto; 
+    
+    background-color: black;        /* I wanted to hide the backgrounds mark since I got it from Gemini, it had a gemini mark */
+    color: white;
+    
+    text-decoration: none;
+    padding: 10px 20px;
+    
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    border: 1px solid white;        /* To make it stand out a bit */
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.seeMore:hover {                /* For a nice effect */
+    background-color: white; 
+    color: black;
+}
+
+.dropdown-nav {
+    display: none;
+    position: absolute;
+    top: 100%; 
+    left: -1px; 
+    width: 200px; 
+    background-color: #333333;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    z-index: 99999;
+}
+
+.dropdown-nav li {
+    border: 1px solid white;
+    height: 60px;
+    line-height: 60px; 
+    font-size: 24px;   
+}
+
+.dropdown-nav li a{
+    text-decoration: none;
+    color: white;
+}
+
+nav>ul>li:hover .dropdown-nav{
+    display: block;
+}
+
+
+.linkcolor:link {
+    color:chocolate;
+}
+.linkcolor:visited {
+    color:cornflowerblue;
+}
+.linkcolor:hover {
+    color:bisque;
+}

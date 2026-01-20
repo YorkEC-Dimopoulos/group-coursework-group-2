@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+body {
+
+    background-color: black;
+}
+
+
+
+/*Nav bar created by Nikos Papadopoulos */
+nav
+{   
+    color: white;
+    z-index: 999999;
+    background-color: rgb(31, 30, 30);
+    position: sticky;
+    top:0px;
+    height:80px;
+    left:0px;
+    right:0px;
+}
+nav ul{
+    display: block;
+    margin-top: 0;
+    padding: 0;
+    list-style-type: none;
+    margin-left: 200px;
+    text-decoration: none;
+    
+}
+nav>ul>li{
+    float: left;
+    text-align: center;
+    margin:0px 0px 0px 0px;
+    font-size: 34px;
+    border:1px solid white;
+    width: 200px;
+    height:62px;
+    line-height:75px;
+    background-color: #333333;
+    padding-bottom: 10px;
+    box-shadow:
+        0 1px 2px #fff,
+        0 -1px 1px #666,
+        inset 0 -1px 1px rgba(0,0,0,0.5),
+        inset 0 1px 1px rgba(255,255,255,0.8);
+    display:block;
+
+    position: relative; 
+    float: left;        
+}
+nav>ul a:hover
+{
+    background-color: #1f2327;
+}
+.selected
+{
+    font-weight: bold;
+    color: antiquewhite;
+    text-decoration: none;
+ 
+}
+nav>ul>li>a:visited
+{
+    color:inherit;
+    text-decoration:none;
+}
+nav>ul>li>a:link
+{
+    color:inherit;
+    text-decoration:none;
+}
+nav a
+{
+    display:block;
+}
+
+.dropdown-nav {
+    display: none;
+    position: absolute;
+    top: 100%; 
+    left: -1px; 
+    width: 200px; 
+    background-color: #333333;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    z-index: 99999;
+}
+
+.dropdown-nav li {
+    border: 1px solid white;
+    height: 60px;
+    line-height: 60px; 
+    font-size: 24px;   
+}
+
+.dropdown-nav li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255)
+}
+
+nav>ul>li:hover .dropdown-nav{
+    display: block;
+}
+
+
+#footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    color: white;
+    text-align: left;
+    font-family: 'Permanent Marker', cursive;
+}
+
+#logo {
+    width:50px;
+}
+
+.slideshow{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position: center;
+    aspect-ratio: 16/9;
+    width: 100%;
+    
+}
+
+.SScontrol{
+    font-size: 100px;
+    font-weight: bolder;
+    font-family: monospace;
+    color: white;
+    font-family: 'Permanent Marker', cursive;
+}
+
+.SSlist{
+    list-style-type: none;
+    padding: 40px;
+}
+
+.picture{
+    width:800px;
+    height: 600px;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+.indicator{
+    width: 200px;
+    height: 100px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+#back:hover{
+    transform: translateX(-10px);
+}
+
+#forward:hover{
+    transform: translateX(+10px);
+}
+
+#OneUPBack2Main{
+    width: 400px;
+    height: 300px;
+    position: fixed;
+    align-items: bottom;
+    position: right;
+    display: flex;
+    aspect-ratio: 16/9;
+}
+
+
+
+
+
+
+
+

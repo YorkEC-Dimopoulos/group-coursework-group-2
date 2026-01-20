@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+/*start of nav bar, created by Nikos Papadopoulos */
+nav
+{   
+    color:white;
+    z-index: 999999;
+    background-color: rgb(31, 30, 30);
+    position: sticky;
+    top:0px;
+    height:80px;
+    left:0px;
+    right:0px;
+}
+nav ul{
+    display: block;
+    /* overflow: hidden; */
+    margin-top: 0;
+    padding: 0;
+    list-style-type: none;
+    margin-left: 200px;
+    text-decoration: none;
+    
+}
+nav>ul>li{
+    float: left;
+    text-align: center;
+    margin:0px 0px 0px 0px;
+    font-size: 34px;
+    border:1px solid white;
+    width: 200px;
+    height:62px;
+    line-height:75px;
+    background-color: #333333;
+    padding-bottom: 10px;
+    box-shadow:
+        0 1px 2px #fff,
+        0 -1px 1px #666,
+        inset 0 -1px 1px rgba(0,0,0,0.5),
+        inset 0 1px 1px rgba(255,255,255,0.8);
+    display:block;
+
+    position: relative; /* I added this*/
+    float: left;        /* I added this*/
+}
+nav>ul a:hover
+{
+    background-color: #1f2327;
+}
+.selected
+{
+ font-weight: bold;
+ color: antiquewhite;
+ text-decoration: none;
+ 
+}
+nav>ul>li>a:visited
+{
+    color:inherit;
+    text-decoration:none;
+}
+nav>ul>li>a:link
+{
+    color:inherit;
+    text-decoration:none;
+}
+nav a
+{
+    display:block;
+}
+/*end of nav bar*/
+
+/*background color*/
+body {
+    background-color: black;
+}
+
+/*picture settings*/
+#Pictures {
+    display: flex;
+    justify-content: space-between; /*pushed one to the left and the other one to the right*/
+    padding: 50px;  
+    margin-bottom: 80px;           
+}
+#Pictures img {
+    width: 700px; 
+    height: 500px;
+    object-fit: contain; /*prevent trimming the pictures*/
+}
+#Pictures2 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /*next line is Kaan's recommendation, because it looks different in other screens*/             
+    flex-wrap: wrap; 
+}
+#Pictures2 img {
+    width: 500px; 
+    height: 250px;
+    object-fit: contain; /*prevent trimming the pictures*/
+}
+.upper-pic {
+    font-family: 'Permanent Marker';
+    color: white;
+    text-align: center;
+}
+#heading {
+    font-family: 'Permanent Marker';
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+/*copied from Kaan*/
+#logo {
+    width:50px;
+}
+#footer {
+    color:white;
+    display:flex;
+    gap: 20px;   
+}
+
+/*navigation buttons*/
+.navigation-buttons {
+    display: flex;
+    justify-content: flex-end; /*push them to the right side*/
+    gap: 15px; 
+    padding: 20px; 
+    margin-top: 40px; 
+}
+.button {
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 10px;
+}
+.button:hover {
+    background-color: white;
+    color: black;
+}
+
+.linkcolor:link {
+    color:chocolate;
+}
+.linkcolor:visited {
+    color:cornflowerblue;
+}
+.linkcolor:hover {
+    color:bisque;
+}

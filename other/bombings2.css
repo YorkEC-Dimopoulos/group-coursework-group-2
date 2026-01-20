@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+body {
+  background-image: url("../images/background-16.9-big-hole.png");
+
+    background-size: cover;               
+    background-position: center center;
+    background-attachment:fixed;
+    
+    margin: 0;                 
+    padding: 0;                     
+    height: 100vh;
+    overflow: hidden;              
+    display: flex;
+    flex-direction: column;
+}   
+nav
+{   
+    z-index: 999999;
+    background-color: rgb(31, 30, 30);
+    position: sticky;
+    top:0px;
+    height:80px;
+    left:0px;
+    right:0px;
+}
+nav ul{
+    display: block;
+    margin-top: 0;
+    padding: 0;
+    list-style-type: none;
+    margin-left: 200px;
+    text-decoration: none;
+    
+}
+
+nav>ul>li{
+     color: white;
+    float: left;
+    text-align: center;
+    margin:0px 0px 0px 0px;
+    font-size: 34px;
+    border:1px solid white;
+    width: 200px;
+    height:62px;
+    line-height:75px;
+    background-color: #333333;
+    padding-bottom: 10px;
+    box-shadow:
+        0 1px 2px #fff,
+        0 -1px 1px #666,
+        inset 0 -1px 1px rgba(0,0,0,0.5),
+        inset 0 1px 1px rgba(255,255,255,0.8);
+    display:block;
+}
+
+nav>ul a:hover
+{
+    background-color: #1f2327;
+}
+nav>ul>li>a:visited
+{
+    color:inherit;
+    text-decoration:none;
+}
+
+nav>ul>li>a:link
+{
+    color:inherit;
+    text-decoration:none;
+}
+nav a
+{
+    display:block;
+}
+.dropdown {
+    display: none;
+    
+    top: 100%; 
+    left: -1px; 
+    width: 200px; 
+    background-color: #333333;
+    padding: 0;
+    margin: 0;
+    }
+
+.dropdown li {
+    border: 1px solid white;
+    height: 60px;
+    line-height: 60px; 
+    font-size: 24px;   
+}
+
+.dropdown li a{
+    text-decoration: none;
+    color: black
+}
+
+nav>ul>li:hover .dropdown{
+    display: block;
+}
+#bombings-header{
+    color: white;
+    font-family: 'Permanent Marker', cursive;
+    font-size: 50px;
+    margin-top: 150px; 
+    padding-bottom: 0px;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.table-page{
+    text-align: center;
+    margin-top: 50px;
+    display: flex;
+
+}
+
+
+#table{
+    margin: auto;
+    border-collapse: collapse;
+}
+#table th{
+    font-family: 'Permanent Marker', cursive;
+
+    font-size: 25px;
+    padding: 15px;
+    letter-spacing: 1.5px;
+    color: white;   
+    background-color: rgba(0, 0, 0, 0.65);
+    border-radius: 5px;
+    text-transform: uppercase;
+    border-bottom: 3px solid white;
+
+    }
+#table td{
+    padding: 20px;
+}
+#table img{
+    width: 450px;
+    height: 230px;
+    object-fit: cover;
+    border: 3px solid black;
+    cursor: pointer;
+    
+}
+#table img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px white;
+
+}
+footer {
+    color:white;
+    padding: 30px; 
+    margin-top:auto; 
+    position:relative;
+}
+#bombings2-footer {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap : 20px;
+
+}
+#logo {
+    width:50px;
+
+}
+.gallery {
+   position: absolute;
+   right: 30px;
+   bottom: 30px;
+   background-color: black;      
+   color: white;
+   text-decoration: none;
+   padding: 15px 30px;
+   font-weight: bold;
+   font-size: 16px;
+   text-transform: uppercase;
+   border: 1px solid white;        
+   border-radius: 4px;
+   transition: 0.3s;
+}
+
+
+.gallery:hover {                
+    background-color: white; 
+    color: black;
+}

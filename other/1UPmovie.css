@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+/*Nav bar created by Nikos Papadopoulos */
+nav
+{   
+    color: white;
+    z-index: 999999;
+    background-color: rgb(31, 30, 30);
+    position: sticky;
+    top:0px;
+    height:80px;
+    left:0px;
+    right:0px;
+}
+nav ul{
+    display: block;
+    margin-top: 0;
+    padding: 0;
+    list-style-type: none;
+    margin-left: 200px;
+    text-decoration: none;
+    
+}
+nav>ul>li{
+    float: left;
+    text-align: center;
+    margin:0px 0px 0px 0px;
+    font-size: 34px;
+    border:1px solid white;
+    width: 200px;
+    height:62px;
+    line-height:75px;
+    background-color: #333333;
+    padding-bottom: 10px;
+    box-shadow:
+        0 1px 2px #fff,
+        0 -1px 1px #666,
+        inset 0 -1px 1px rgba(0,0,0,0.5),
+        inset 0 1px 1px rgba(255,255,255,0.8);
+    display:block;
+
+    position: relative; 
+    float: left;        
+}
+nav>ul a:hover
+{
+    background-color: #1f2327;
+}
+.selected
+{
+ font-weight: bold;
+ color: antiquewhite;
+ text-decoration: none;
+ 
+}
+nav>ul>li>a:visited
+{
+    color:inherit;
+    text-decoration:none;
+}
+nav>ul>li>a:link
+{
+    color:inherit;
+    text-decoration:none;
+}
+nav a
+{
+    display:block;
+}
+
+.dropdown-nav {
+    display: none;
+    position: absolute;
+    top: 100%; 
+    left: -1px; 
+    width: 200px; 
+    background-color: #333333;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    z-index: 99999;
+}
+
+.dropdown-nav li {
+    border: 1px solid white;
+    height: 60px;
+    line-height: 60px; 
+    font-size: 24px;   
+}
+
+.dropdown-nav li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255)
+}
+
+nav>ul>li:hover .dropdown-nav{
+    display: block;
+}
+
+body {
+
+    background-image: url("../images/background-16.9-big-hole.png");
+
+    background-size: cover;               
+    background-position: center center;
+    background-attachment:fixed;
+    
+    margin: 0;                 
+    padding: 0;                     
+    height: 100vh;
+    overflow: hidden;               
+    display: flex;
+    flex-direction: column;
+
+}
+
+#hole-1UP {
+    width: 550px;                  
+    height: 300px;             
+    border-radius: 50%;       
+    margin: 110px auto; 
+    
+    display: flex;                  
+    align-items: center;           
+    justify-content: center;        
+    
+    font-family: 'Permanent Marker', cursive;       
+    color: white;                   
+    text-align: center;             
+    font-size: 50px;                
+    line-height: 1.4;               
+    padding: 50px;                 
+    letter-spacing: 1.5px;              
+
+    background-color: transparent;         
+    overflow: hidden;      
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 0;
+}
+
+.responsive-iframe {
+    position: fixed;
+    top: 30%;
+    left: 33%;
+    bottom: 60%;
+    right: 33%;
+    width: 35%;
+    height: 35%;
+    border: 5px solid white;
+}
+
+#footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    color: white;
+    text-align: left;
+    font-family: 'Permanent Marker', cursive;
+}
+
+
+#logo {
+    width:50px;
+}
+
+#picturesNext{
+    width: 100%;
+    height: 100%;
+}
+
+#nextpicture{
+    position: fixed;
+    bottom: 1%;
+    left: 75%;
+    z-index: 9999;
+}
+
+
+
+

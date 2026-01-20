@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gallery2</title>
+        <link href="..\other\gallery2.css" rel="stylesheet">
+    </head> 
+    <body>
+        <nav class="navbar">
+            <ul>
+                <li>
+                    <a href="../index.html">Home</a>
+                </li>
+                <li>
+                    <a href="../html/Dictionary.html">Dictionary</a>
+                </li>
+                <li>
+                    <a href="../html/History.html">History</a>
+                </li>
+               <li> 
+                    <a href="#">Gallery</a>
+                </li>
+                <li style="float:right">
+                    <a href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </nav>
+        <main class="gallery-container">  
+            <div class="main-image">
+                <button id="previous">&#10094;</button>
+                <img id="current-image" src="..\images\1up14.png" alt="current image">
+                <button id="next">&#10095;</button>
+            </div>
+            <div class="rest-images">
+                <img src="../images/1up14.png" onclick="showImage(0)">
+                <img src="../images/psaria5.jpg" onclick="showImage(1)">
+                <img src="../images/psaria4.jpg" onclick="showImage(2)">
+                <img src="../images/tagging2.jpg" onclick="showImage(3)">
+                <img src="../images/random3.png" onclick="showImage(4)">
+                <img src="../images/psaria1.png" onclick="showImage(5)">
+                <img src="../images/random11.jpg" onclick="showImage(6)">
+                <img src="../images/random8.jpg" onclick="showImage(7)">
+                <img src="../images/atados14.jpg" onclick="showImage(8)">
+                <img src="../images/random19.jpg" onclick="showImage(9)">
+            </div>
+        </main>
+
+        <footer>
+            <div id="bombings-footer">
+                <p>Page created by <a href="../students/gkolias.html">Gkolias Ioannis</a></p>
+                <img src="../images/logo.png" alt="logo" id="logo">
+            </div>
+        </footer>  
+     <script src="../other/gallery2.js"></script>    
+    </body>
+
+</html>
